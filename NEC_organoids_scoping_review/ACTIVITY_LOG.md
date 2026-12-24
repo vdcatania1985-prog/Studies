@@ -13,6 +13,7 @@
 | A05 | CORE41 v0.6 preparation | Complete; pre-review |
 | A06 | Independent reviewer materials | Prepared |
 | A07 | Supplementary-source mapping | Partial |
+| P14 | Confirm original dataset v13 identifier and checksum | Completed 24 Dec 2026. See [verification](VERSION_HISTORY.md#dataset-v13-verification-p14). |
 
 ## Open activities
 
@@ -31,7 +32,10 @@
 | P11 | Final PRISMA-ScR reconciliation | Before release |
 | P12 | Manuscript and figure revalidation | Before release |
 | P13 | Final scientific audit and author approval | Before submission |
-| P14 | Confirm original dataset v13 identifier and checksum | Documentation |
+
+## 24 Dec 2026 — P14
+
+Verified the File Library identifier and recomputed the SHA-256 of the original v13 workbook. The filename and digest matched both 14 Dec matrices. This closes the file identity check only. Scientific validation and independent review remain pending.
 
 ## Activity recording template
 
